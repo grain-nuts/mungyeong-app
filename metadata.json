@@ -1,0 +1,5 @@
+{
+  "name": "Weekly Meal Planner",
+  "description": "A weekly meal attendance registration app where users can sign up for Morning, Lunch, and Dinner slots.",
+  "requestFramePermissions": []
+}
